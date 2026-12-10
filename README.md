@@ -9,6 +9,7 @@ Job search workspace with [Claude Code skills](https://code.claude.com/docs/en/s
 | `write-cover-letter` | Concise cover letter / German Anschreiben |
 | `interview-prep` | Company brief, likely questions, STAR stories, mock interview |
 | `track-applications` | Maintains `applications/tracker.csv` |
+| `job-search` | Finds and scores new openings against your preferences (adapted from Proficiently, MIT) |
 
 Suggested layout:
 
