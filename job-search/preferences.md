@@ -12,6 +12,11 @@
 - (Junior) SAP FI/CO Consultant / SAP FICO Analyst / S/4HANA Finance
 - *To add: the "something else" role type you mentioned*
 
+## Student Roles (while enrolled)
+- Werkstudent / working student: Controlling, Finance & Accounting, SAP, IT-Projektmanagement, Business Analysis, Prozessmanagement, Data/BI
+- Internships (Praktikum), voluntary only: skip postings limited to a mandatory internship (Pflichtpraktikum)
+- Salary minimum does not apply to student roles
+
 ## Search Terms
 IT Projektmanager, IT Project Manager, Business Analyst, Controller, Controlling, FP&A Analyst, Finance Analyst, SAP FICO Consultant, SAP FI/CO Berater, S/4HANA Finance
 
