@@ -17,6 +17,10 @@
 - Internships (Praktikum), voluntary only: skip postings limited to a mandatory internship (Pflichtpraktikum)
 - Salary minimum does not apply to student roles
 
+## Sources
+- StepStone (www.stepstone.de): most German jobs, mostly German-language postings
+- arbeitnow (www.arbeitnow.com/api/job-board-api): English-speaking jobs in Germany; filter to German locations or remote
+
 ## Search Terms
 IT Projektmanager, IT Project Manager, Business Analyst, Controller, Controlling, FP&A Analyst, Finance Analyst, SAP FICO Consultant, SAP FI/CO Berater, S/4HANA Finance
 

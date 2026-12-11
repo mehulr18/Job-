@@ -103,3 +103,20 @@ Source: StepStone, last 24 hours (254 listings, 103 new and relevant after filte
 | (Junior) Controller | Brainlab | München | N/A | https://www.stepstone.de/stellenangebote--Junior-Controller-Muenchen-Brainlab--14854017-inline.html | Medium | English posting; German + English; at least 2 years of experience |
 | Junior AI Project Manager | tesa SE | Hamburg, Norderstedt | N/A | https://www.stepstone.de/stellenangebote--Junior-AI-Project-Manager-Hamburg-Norderstedt-tesa-SE--14857923-inline.html | Low | English; German only an advantage, but several years of project management experience required |
 | Solution Consultant – Supply Chain Applications/SAP eWM, WM (f/m/d) | Henkell & Co. | Wiesbaden | N/A | https://www.stepstone.de/stellenangebote--Solution-Consultant-Supply-Chain-Applications-SAP-eWM-WM-f-m-d-Wiesbaden-Henkell-Co-Sektkellerei-KG--12743970-inline.html | Low | English posting; 3–5 years SAP EWM/WM experience |
+
+## 2026-12-11 - Search: English-speaking jobs in Germany (arbeitnow.com, last 7 days)
+
+Source: arbeitnow.com job feed (2,652 listings, all European; 48 relevant English-language roles in Germany or remote).
+
+| Job Title | Company | Location | Salary | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| SAP Product Specialist (f/m/d) | Qorelo | Berlin | N/A | https://www.arbeitnow.com/jobs/companies/qorelo/sap-product-specialist-berlin-219632 | High | Turn SAP consulting knowledge into AI agent workflows; needs hands-on SAP project experience in a core module (FI/CO counts); English |
+| (Junior) Finance Operations Manager (all genders) | Holidu | Munich | N/A | https://www.arbeitnow.com/jobs/companies/holidu/junior-finance-operations-manager-all-genders-munich-187844 | High | Explicitly entry level; finance, payments, reconciliation; uses AI to automate; no German requirement found |
+| Strategy & Operations Working Student | Celonis | Munich | N/A | https://www.arbeitnow.com/jobs/companies/celonis/strategy-operations-working-student-munich-467015 | High | Student. Process-mining/AI company; GTM strategy team; English |
+| Project Manager SAP (m/w/d) - fully remote | Roadsurfer | Remote (Munich HQ) | €42k–78k | https://www.arbeitnow.com/jobs/companies/roadsurfer/project-manager-sap-fully-remote-munich-361882 | Medium | FI/CO processes, English required, German a plus; but needs 2+ years in SAP projects incl. a full go-live and S/4HANA Public Cloud |
+| Strategy & Operations Associate (w/m/d) | Mmaah Berlin GmbH | Berlin | N/A | https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/strategy-operations-associate-berlin-6462 | Medium | Generalist: business cases, planning, reporting, process improvement; master's + internships or up to 2 years |
+| Fellowship Consulting - Financial Services / Data & AI (3-6 months) | Alaika | Munich | N/A | https://www.arbeitnow.com/jobs/companies/alaika/fellowship-consulting-financial-services-data-ai-3-6-months-munchen-bavaria-110512 | Medium | 3–6 month fellowship, path to full-time after graduation; fluent English, German a plus |
+| Revenue Operations Specialist | Peec AI | Berlin | €60k–90k | – | Low | 1–3 years in RevOps; not your background |
+| Business Analyst | Ideasoft | Remote | N/A | – | Low | 3+ years as a business analyst |
+| Machine Learning Consultant | Machine Learning Reply | Munich | N/A | – | Skip | German C1 required; ML degree |
+| FP&A Manager DACH | Tonies | Düsseldorf | N/A | – | Skip | 5+ years; business-fluent German |
