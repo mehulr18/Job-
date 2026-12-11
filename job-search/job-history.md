@@ -120,3 +120,48 @@ Source: arbeitnow.com job feed (2,652 listings, all European; 48 relevant Englis
 | Business Analyst | Ideasoft | Remote | N/A | – | Low | 3+ years as a business analyst |
 | Machine Learning Consultant | Machine Learning Reply | Munich | N/A | – | Skip | German C1 required; ML degree |
 | FP&A Manager DACH | Tonies | Düsseldorf | N/A | – | Skip | 5+ years; business-fluent German |
+
+## 2026-12-11 - Search: DAX 40 careers sites (English-speaking, full-time + student)
+
+Source: the companies' own careers sites, searched for controlling, finance, FP&A, SAP, business analyst, project manager, transformation, working student/Werkstudent, intern/Praktikum, limited to Germany. Each matching posting was opened to check its language and German requirement.
+
+Checked (6 of 40): DHL Group, Allianz, BASF, Hannover Re, Siemens, Munich Re. About 1,000 listings found; 249 relevant titles opened; 82 written in English.
+Not checked:
+- Airbus and Bayer: their Workday job sites rate-limited this connection.
+- SAP: blocked automated access.
+- Infineon: its API refused the request.
+- Deutsche Börse: search only loads in a browser.
+- E.ON: search page returned 404.
+- FMC, Qiagen, Fresenius, Beiersdorf, Merck, Siemens Energy, Siemens Healthineers, Vonovia: job system on a host not yet allowed.
+- Brenntag, Daimler Truck, GEA, BMW: no connection.
+- The rest: no job search found on the page fetched.
+
+### Full-time / graduate programmes
+
+| Job Title | Company | Location | Posted | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Traineeprogram START IN Finance & Controlling, focus Controlling | BASF | Limburgerhof | 2026-11-14 | https://basf.jobs/dark_green_agri/job/Limburgerhof-Traineeprogram-START-IN-Finance-&-Controlling-with-focus-Controlling-%28mfd%29/1180474501/ | High | 3 rotations of 6 months; max. 3 years' experience; needs 3-month finance/controlling internship + 3 months abroad; fluent English required, German a plus |
+| Trainee – Business & Project Excellence (MEAG) | Munich Re | Munich | 2026-12-10 | https://careers.munichre.com/en/job/munich/trainee-business-and-project-excellence-m-f-d/3197/47646961280 | High | 18-month programme incl. Finance rotation, start 1 Sep 2027; English C1 + German B2 (matches you) |
+| International Graduate Trainee – business administration / economics | Munich Re | Munich | 2026-11-12 | https://careers.munichre.com/en/job/munich/international-graduate-trainee-focus-on-business-administration-economics-m-f-d/3342/46850920832 | High | 24 months incl. international assignment; up to 2 years' experience; Power BI/SQL/Python a plus; English and German required (level not stated) |
+| Siemens Graduate Program Germany – Digital Industries (Services / Projects & Services Execution) | Siemens | Erlangen | 2026-12-04 | https://jobs.siemens.com/en_US/externaljobs/JobDetail/528002 | Medium | 2-year rotation programme; fluent English, German a plus; 4+ months international experience; leans technical |
+| Business Analyst (24 months) | Allianz Global Investors | Frankfurt | 2026-12-02 | https://careers.allianz.com/global/en/job/AISAIPGB110841EXTERNALENGLOBAL | Low | English only; but IT-side (APIs, incident triage, technical degree) |
+| Commercial Performance Analyst | DHL Group | Bonn | 2026-12-04 | https://careers.dhl.com/global/en/job/DPDHGLOBALAV395626ENGLOBALEXTERNAL | Low | KPI/forecasting/management reporting, English; asks for strong experience; advert ends 11 Dec 2026 |
+| Financial Analyst – Power BI (fixed-term) | Allianz | Munich | 2026-12-11 | https://careers.allianz.com/global/en/job/AISAIPGB111707EXTERNALENGLOBAL | Skip | 5+ years required |
+| Procurement Controller | BASF | Münster | 2026-12-04 | – | Skip | 8+ years required |
+| Financial Accountant HGB/IFRS & Finance Transformation | Hannover Re | Hannover | 2026-12-05 | – | Skip | Fluent German required |
+
+### Working student / internship
+
+| Job Title | Company | Location | Posted | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Working Student – Revenue & Expenses | Allianz Global Investors | Frankfurt | 2026-12-10 | https://careers.allianz.com/global/en/job/AISAIPGB111637EXTERNALENGLOBAL | High | Finance & Accounting; Master's students; fluent English, no German requirement |
+| Intern – Private Markets Investment Controlling & Valuation | Allianz | Munich | 2026-12-03 | https://careers.allianz.com/global/en/job/AISAIPGB111109EXTERNALENGLOBAL | High | 6 months from March 2027; English required, German a plus |
+| Working Student / Intern "IT Governance" | Allianz Direct | Munich | 2026-12-08 | https://careers.allianz.com/global/en/job/AISAIPGB111422EXTERNALENGLOBAL | High | Process/governance, BPMN; English B2/C1, German a plus |
+| Intern – Corporate Development | DHL Group | Bonn | 2026-12-11 | https://careers.dhl.com/global/en/job/DPDHGLOBALAV355521ENGLOBALEXTERNAL | High | Start March/April 2027; Master's students; fluent English |
+| Workplace Services Commercial Management intern / working student | Allianz | Unterföhring (Munich) | 2026-12-07 | https://careers.allianz.com/global/en/job/AISAIPGB111350EXTERNALENGLOBAL | Medium | Finance/economics students; German optional |
+| Working Student – Business Transformation at Allianz SE | Allianz | Munich | 2026-11-17 | https://careers.allianz.com/global/en/job/AISAIPGB110128EXTERNALENGLOBAL | Medium | Agile transformation; English posting |
+| Intern – Allianz Consulting – Insurance Transformation | Allianz | Unterföhring (Munich) | 2026-11-27 | https://careers.allianz.com/global/en/job/AISAIPGB110908EXTERNALENGLOBAL | Medium | Inhouse consulting; fluent English, German a plus |
+| Working Student – Active Fixed Income, Credit Portfolio Mgmt | Munich Re (MEAG) | Munich | 2026-11-20 | https://careers.munichre.com/en/job/munich/working-student-in-active-fixed-income-credit-portfolio-management-m-f-d/3197/47075857856 | Medium | Finance/economics students; German not required |
+| Working Student – Succession Risk Management | Siemens | Erlangen | 2026-11-30 | https://jobs.siemens.com/en_US/externaljobs/JobDetail/525574 | Medium | 20 h/week, on site; business/analytics students |
+| Internship Financing Subsidiaries & Joint Ventures | BASF | Ludwigshafen | 2026-12-11 | https://basf.jobs/job/Ludwigshafen-am-Rhein-Internship-Financing-Subsidiaries-&-Joint-Ventures-%28mfd%29/1465380033/ | Medium | From April 2027, 3–6 months; excellent English + good German |
+| Elevate Internship Program, DHL Consulting | DHL Group | Bonn | ongoing | https://careers.dhl.com/global/en/job/DPDHGLOBAL517ENGLOBALEXTERNALAVATUREDHLC | Medium | Rolling 2027 start dates; no German required |
