@@ -34,7 +34,7 @@ Working Student: 04/2026 – 09/2026 · Intern: 10/2025 – 03/2026
 ## Education
 
 ### M.Sc. Economics, University of Bonn
-10/2022 – ongoing (final semester) · Finance, Banking & Securitization, Digital Finance, Econometrics
+10/2022 – 09/2027 (expected) · Finance, Banking & Securitization, Digital Finance, Econometrics
 
 ### B.A. (Hons.) Economics, Jamia Millia Islamia, Delhi
 08/2018 – 07/2021 · Statistics, Financial Economics, International Trade

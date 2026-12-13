@@ -13,6 +13,8 @@
 - *To add: the "something else" role type you mentioned*
 
 ## Student Roles (while enrolled)
+- Enrolled until MSc completion in 09/2027: working student and internship contracts must end by then
+- Graduate/trainee programmes starting from 09/2027 onward are a good fit
 - Werkstudent / working student: Controlling, Finance & Accounting, SAP, IT-Projektmanagement, Business Analysis, Prozessmanagement, Data/BI
 - Internships (Praktikum), voluntary only: skip postings limited to a mandatory internship (Pflichtpraktikum)
 - Salary minimum does not apply to student roles

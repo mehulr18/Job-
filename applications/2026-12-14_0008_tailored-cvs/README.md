@@ -10,7 +10,7 @@ Three CVs tailored to the matches from the 2026-12-13 careers-site scan. All fac
 
 ## Check before applying
 
-- **Enrolment:** TUI and Delivery Hero need you enrolled for the whole contract: TUI 6 months, Delivery Hero 12 months at 20 h/week. AUTO1 accepts a degree "in progress or recently completed". When do you finish the MSc?
+- **Enrolment (MSc ends 09/2027):** TUI (6 months) fits. AUTO1 fits (degree in progress is fine). Delivery Hero asks for 12 months at 20 h/week; starting in early 2027 would run past September 2027, so you'd be about 4 months short. Ask the recruiter whether a contract until September 2027 works.
 - **Location:** none of these is near Reutlingen. TUI needs you in Hannover once a week; Delivery Hero 2 days a week in Berlin; AUTO1 is in Berlin. The CVs don't say you'll relocate. Add it if that's true.
 - **TUI wants a cover letter, proof of enrolment and a transcript.** TUI only replies after Christmas.
 - **"100M+"** (Pitchkrafts): add the currency if you know it (USD or INR).
