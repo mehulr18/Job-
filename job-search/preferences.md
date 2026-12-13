@@ -50,7 +50,7 @@ IT Projektmanager, IT Project Manager, Business Analyst, Controller, Controlling
 - [ ] Outside Germany
 
 ## Companies of Interest
-- (none yet)
+- The 100 largest listed German companies: see `job-search/target-companies.md` (check their careers sites directly)
 
 ## Companies to Avoid
 - (none yet)
