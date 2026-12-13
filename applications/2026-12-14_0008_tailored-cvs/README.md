@@ -1,4 +1,4 @@
-# Tailored CVs – 2026-12-14 00:08
+# Tailored CVs and cover letters – 2026-12-14 00:08
 
 Three CVs tailored to the matches from the 2026-12-13 careers-site scan. All facts come from `resume/Mehul_Rawat_CV.pdf`; nothing was added that isn't in your CV. Date of birth and street address were left out (common for English-language applications).
 
@@ -7,6 +7,13 @@ Three CVs tailored to the matches from the 2026-12-13 careers-site scan. All fac
 | Rawat_Resume_WorkingStudentTreasury_TUI_Dec2026.md | Working Student Finance Treasury | TUI Business Services | Hannover (office 1×/week) | https://jobs.tuigroup.com/job/Hannover-Working-Student-%28mfd%29-Finance-Treasury-NI-30625/1465395733/ |
 | Rawat_Resume_BusinessAnalystIntern_AUTO1_Dec2026.md | Business Analyst Intern | AUTO1 Group | Berlin | https://www.auto1-group.com/jobs/business-analyst-intern-f-m-x-5072504101 |
 | Rawat_Resume_WorkingStudentProductOps_DeliveryHero_Dec2026.md | Working Student, Product Operations (Vendor) | Delivery Hero | Berlin (on campus 2 days/week) | https://jobs.smartrecruiters.com/DeliveryHero/744000165210494 |
+
+## Cover letters
+
+- Rawat_CoverLetter_WorkingStudentTreasury_TUI_Dec2026.md
+- Rawat_CoverLetter_BusinessAnalystIntern_AUTO1_Dec2026.md
+- Rawat_CoverLetter_WorkingStudentProductOps_DeliveryHero_Dec2026.md
+- cover-letter-notes.md: strengths used, gaps, alternative openings and interview talking points
 
 ## Check before applying
 
