@@ -170,8 +170,8 @@ Not checked:
 
 Their own careers sites are not reachable from this session yet, so each company was searched on StepStone instead (3 result pages per company).
 
-- 45 companies had listings on StepStone (687 in total). 168 matched your target roles; only 6 were written in English.
-- 17 companies post nothing on StepStone: BioNTech, Sartorius, Uniper, DWS, Delivery Hero, Evonik, HELLA, Deutsche Wohnen, CTS Eventim, Nemetschek, Wacker Chemie, PUMA, Carl Zeiss Meditec, flatexDEGIRO, Ottobock, Südzucker, K+S, RWE. These need their own careers sites.
+- 44 companies had listings on StepStone. 168 matched your target roles; only 6 were written in English.
+- 18 companies post nothing on StepStone: BioNTech, Sartorius, Uniper, DWS, Delivery Hero, Evonik, HELLA, Deutsche Wohnen, CTS Eventim, Nemetschek, Wacker Chemie, PUMA, Carl Zeiss Meditec, flatexDEGIRO, Ottobock, Südzucker, K+S, RWE. These need their own careers sites.
 
 | Job Title | Company | Location | Posted | Link | Fit | Notes |
 |-----------|---------|----------|--------|------|-----|-------|
