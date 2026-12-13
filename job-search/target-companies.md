@@ -34,9 +34,9 @@ The 100 largest listed German companies by market cap (companiesmarketcap.com, a
 | 28 | Fresenius | Tried 2026-12-11, not reachable: job site host not allowed yet |
 | 29 | Adidas | Tried 2026-12-11, no searchable job list found |
 | 30 | Hochtief | Tried 2026-12-11, no searchable job list found |
-| 31 | Hapag-Lloyd | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 31 | Hapag-Lloyd | Careers site blocks automated access (2026-12-13) |
 | 32 | EnBW | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
-| 33 | BioNTech | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 33 | BioNTech | Careers site checked 2026-12-13: no English-friendly fit (mostly senior) |
 | 34 | MTU Aero Engines | Tried 2026-12-11, no searchable job list found |
 | 35 | Beiersdorf | Tried 2026-12-11, not reachable: job site host not allowed yet |
 | 36 | Traton | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
@@ -47,14 +47,14 @@ The 100 largest listed German companies by market cap (companiesmarketcap.com, a
 | 41 | Continental | Tried 2026-12-11, no searchable job list found |
 | 42 | Symrise | Tried 2026-12-11, no searchable job list found |
 | 43 | DWS Group | StepStone 2026-12-13: no listings there; careers site not reachable yet |
-| 44 | Delivery Hero | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 44 | Delivery Hero | Careers site checked 2026-12-13: 26 jobs in Germany; 2 English student roles |
 | 45 | GEA Group | Tried 2026-12-11, not reachable: no connection |
-| 46 | Lufthansa | StepStone only, 2026-12-13: 12 listings, no English-friendly fit |
+| 46 | Lufthansa | Careers site allowed 2026-12-13, but jobs load from another host not yet allowed |
 | 47 | Hensoldt | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
 | 48 | Fresenius Medical Care | Tried 2026-12-11, not reachable: job site host not allowed yet |
 | 49 | INNIO | StepStone only, 2026-12-13: 14 listings, no English-friendly fit |
 | 50 | Nordex | StepStone only, 2026-12-13: 15 listings, no English-friendly fit |
-| 51 | Evonik | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 51 | Evonik | Careers site redirects to www.evonik.com, not yet allowed |
 | 52 | Brenntag | Tried 2026-12-11, not reachable: no connection |
 | 53 | HELLA | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 54 | Rational | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
@@ -79,15 +79,15 @@ The 100 largest listed German companies by market cap (companiesmarketcap.com, a
 | 73 | Bechtle | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
 | 74 | KION Group | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
 | 75 | Birkenstock | StepStone only, 2026-12-13: 19 listings, no English-friendly fit |
-| 76 | TUI | StepStone only, 2026-12-13: 22 listings, no English-friendly fit |
+| 76 | TUI | Careers site checked 2026-12-13: 1 English fit (Working Student Finance Treasury) |
 | 77 | RENK Group | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
 | 78 | Wacker Chemie | StepStone 2026-12-13: no listings there; careers site not reachable yet |
-| 79 | Sixt | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 79 | Sixt | Careers site checked 2026-12-13: ~445 jobs in Germany; English roles need fluent German or 5+ years |
 | 80 | Fielmann | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
-| 81 | PUMA | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 81 | PUMA | Careers site allowed 2026-12-13, but jobs only load in a browser |
 | 82 | Aixtron | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
 | 83 | Krones | StepStone only, 2026-12-13: 5 listings, no English-friendly fit |
-| 84 | AUTO1 | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
+| 84 | AUTO1 | Careers site checked 2026-12-13: 218 jobs in Germany; 1 English fit (Business Analyst Intern) |
 | 85 | Freenet | StepStone only, 2026-12-13: 43 listings, no English-friendly fit |
 | 86 | Aumovio | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
 | 87 | SCHOTT Pharma | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |

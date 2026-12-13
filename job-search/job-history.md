@@ -183,3 +183,18 @@ Their own careers sites are not reachable from this session yet, so each company
 | Global Process Owner | Bechtle | Neckarsulm | ~1 week | – | Skip | Fluent German, senior |
 
 The other 162 matching postings are in German and ask for fluent German.
+
+## 2026-12-13 - Search: careers sites of English-friendly top-100 companies
+
+Newly allowed careers sites: Delivery Hero, AUTO1, Sixt (via SmartRecruiters), BioNTech, TUI. About 900 jobs in Germany; 204 matched your target roles; 12 were written in English.
+Still not searchable: PUMA (jobs load only in a browser), Lufthansa (jobs come from another host not yet allowed), Hapag-Lloyd (blocks automated access), Evonik (redirects to a host not yet allowed).
+
+| Job Title | Company | Location | Posted | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Working Student (m/f/d) Finance Treasury | TUI Group | Hannover | 2026-12-11 | https://jobs.tuigroup.com/job/Hannover-Working-Student-%28mfd%29-Finance-Treasury-NI-30625/1465395733/ | High | Student. English posting; Group Treasury; hybrid |
+| Business Analyst Intern (f/m/x) | AUTO1 Group | Berlin | 2026-12-11 | https://www.auto1-group.com/jobs/business-analyst-intern-f-m-x-5072504101 | High | Internship. Planning, reporting, financial impact of projects; degree in progress; English; Early Careers Program |
+| Working Student, Product Operations (Vendor) | Delivery Hero | Berlin | 2026-12-04 | https://jobs.smartrecruiters.com/DeliveryHero/744000165210494 | Medium | Student. English; operations/process work, no German requirement found |
+| Internship in Inhouse Consulting | Sixt | Munich | 2026-11-06 | https://jobs.smartrecruiters.com/SIXT/744000160170900 | Low | English posting but asks for fluent German and English |
+| Working Student, Corporate Tax | Delivery Hero | Berlin | 2026-11-05 | – | Low | German tax topics; not your area |
+| Intern Inhouse Lean Process Consulting | BioNTech | Mainz | 2026-12-11 | – | Skip | Asks for very good German |
+| Fraud & Payment Analyst / Product Owner / Procurement Manager | Sixt | Munich | Nov 2026 | – | Skip | Several to 5+ years and/or fluent German |
