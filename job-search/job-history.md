@@ -165,3 +165,21 @@ Not checked:
 | Working Student – Succession Risk Management | Siemens | Erlangen | 2026-11-30 | https://jobs.siemens.com/en_US/externaljobs/JobDetail/525574 | Medium | 20 h/week, on site; business/analytics students |
 | Internship Financing Subsidiaries & Joint Ventures | BASF | Ludwigshafen | 2026-12-11 | https://basf.jobs/job/Ludwigshafen-am-Rhein-Internship-Financing-Subsidiaries-&-Joint-Ventures-%28mfd%29/1465380033/ | Medium | From April 2027, 3–6 months; excellent English + good German |
 | Elevate Internship Program, DHL Consulting | DHL Group | Bonn | ongoing | https://careers.dhl.com/global/en/job/DPDHGLOBAL517ENGLOBALEXTERNALAVATUREDHLC | Medium | Rolling 2027 start dates; no German required |
+
+## 2026-12-13 - Search: remaining 62 of the top-100 German companies (via StepStone)
+
+Their own careers sites are not reachable from this session yet, so each company was searched on StepStone instead (3 result pages per company).
+
+- 45 companies had listings on StepStone (687 in total). 168 matched your target roles; only 6 were written in English.
+- 17 companies post nothing on StepStone: BioNTech, Sartorius, Uniper, DWS, Delivery Hero, Evonik, HELLA, Deutsche Wohnen, CTS Eventim, Nemetschek, Wacker Chemie, PUMA, Carl Zeiss Meditec, flatexDEGIRO, Ottobock, Südzucker, K+S, RWE. These need their own careers sites.
+
+| Job Title | Company | Location | Posted | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Auditor Investment, Risk & Finance | HDI AG (Talanx) | Hannover | ~1 week | https://www.stepstone.de/stellenangebote--Auditor-Investment-Risk-Finance-Hannover-HDI-AG--14764827-inline.html | Low | English; German a plus; but several years of audit experience |
+| SAP Inhouse Consultant HCM | Nordex | Remote (Germany) | ~3 days | – | Skip | HCM, not FI/CO; fluent German; several years |
+| Inhouse Consultant SAP Plant Maintenance | FUCHS | Mannheim | ~1 week | – | Skip | Business-fluent German |
+| Project Manager Balance of Plant | Nordex | Hamburg | ~3 days | – | Skip | 5+ years construction |
+| Project Manager – Digital Enabled Service | INNIO | Jenbach (Austria) | ~6 days | – | Skip | Outside Germany; fluent German |
+| Global Process Owner | Bechtle | Neckarsulm | ~1 week | – | Skip | Fluent German, senior |
+
+The other 162 matching postings are in German and ask for fluent German.

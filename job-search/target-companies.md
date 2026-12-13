@@ -18,13 +18,13 @@ The 100 largest listed German companies by market cap (companiesmarketcap.com, a
 | 12 | Bayer | Tried 2026-12-11, not reachable: Workday site rate-limited the connection |
 | 13 | E.ON | Tried 2026-12-11, not reachable: search page returned 404 |
 | 14 | Siemens Healthineers | Tried 2026-12-11, not reachable: job site host not allowed yet |
-| 15 | RWE | Not checked yet |
+| 15 | RWE | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 16 | BASF | Checked 2026-12-11 |
-| 17 | Porsche AG | Not checked yet |
+| 17 | Porsche AG | StepStone only, 2026-12-13: 43 listings, no English-friendly fit |
 | 18 | Rheinmetall | Tried 2026-12-11, no searchable job list found |
 | 19 | Henkel | Tried 2026-12-11, no searchable job list found |
 | 20 | Hannover Re | Checked 2026-12-11 |
-| 21 | Talanx | Not checked yet |
+| 21 | Talanx | StepStone only, 2026-12-13: 6 listings (HDI); 1 English posting, needs several years |
 | 22 | Mercedes-Benz | Tried 2026-12-11, no searchable job list found |
 | 23 | Daimler Truck | Tried 2026-12-11, not reachable: no connection |
 | 24 | Commerzbank | Tried 2026-12-11, no searchable job list found |
@@ -34,73 +34,73 @@ The 100 largest listed German companies by market cap (companiesmarketcap.com, a
 | 28 | Fresenius | Tried 2026-12-11, not reachable: job site host not allowed yet |
 | 29 | Adidas | Tried 2026-12-11, no searchable job list found |
 | 30 | Hochtief | Tried 2026-12-11, no searchable job list found |
-| 31 | Hapag-Lloyd | Not checked yet |
-| 32 | EnBW | Not checked yet |
-| 33 | BioNTech | Not checked yet |
+| 31 | Hapag-Lloyd | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 32 | EnBW | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 33 | BioNTech | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 34 | MTU Aero Engines | Tried 2026-12-11, no searchable job list found |
 | 35 | Beiersdorf | Tried 2026-12-11, not reachable: job site host not allowed yet |
-| 36 | Traton | Not checked yet |
-| 37 | Sartorius | Not checked yet |
-| 38 | Uniper | Not checked yet |
-| 39 | Knorr-Bremse | Not checked yet |
+| 36 | Traton | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 37 | Sartorius | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 38 | Uniper | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 39 | Knorr-Bremse | StepStone only, 2026-12-13: 12 listings, no English-friendly fit |
 | 40 | Vonovia | Tried 2026-12-11, not reachable: job site host not allowed yet |
 | 41 | Continental | Tried 2026-12-11, no searchable job list found |
 | 42 | Symrise | Tried 2026-12-11, no searchable job list found |
-| 43 | DWS Group | Not checked yet |
-| 44 | Delivery Hero | Not checked yet |
+| 43 | DWS Group | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 44 | Delivery Hero | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 45 | GEA Group | Tried 2026-12-11, not reachable: no connection |
-| 46 | Lufthansa | Not checked yet |
-| 47 | Hensoldt | Not checked yet |
+| 46 | Lufthansa | StepStone only, 2026-12-13: 12 listings, no English-friendly fit |
+| 47 | Hensoldt | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
 | 48 | Fresenius Medical Care | Tried 2026-12-11, not reachable: job site host not allowed yet |
-| 49 | INNIO | Not checked yet |
-| 50 | Nordex | Not checked yet |
-| 51 | Evonik | Not checked yet |
+| 49 | INNIO | StepStone only, 2026-12-13: 14 listings, no English-friendly fit |
+| 50 | Nordex | StepStone only, 2026-12-13: 15 listings, no English-friendly fit |
+| 51 | Evonik | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 52 | Brenntag | Tried 2026-12-11, not reachable: no connection |
-| 53 | HELLA | Not checked yet |
-| 54 | Rational | Not checked yet |
-| 55 | Porsche SE | Not checked yet |
-| 56 | Deutsche Wohnen | Not checked yet |
-| 57 | CTS Eventim | Not checked yet |
+| 53 | HELLA | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 54 | Rational | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 55 | Porsche SE | StepStone only, 2026-12-13: 43 listings, no English-friendly fit |
+| 56 | Deutsche Wohnen | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 57 | CTS Eventim | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 58 | Zalando | Tried 2026-12-11, no searchable job list found |
-| 59 | Thyssenkrupp | Not checked yet |
+| 59 | Thyssenkrupp | StepStone only, 2026-12-13: 11 listings, no English-friendly fit |
 | 60 | Scout24 | Tried 2026-12-11, no searchable job list found |
-| 61 | Fraport | Not checked yet |
-| 62 | Nemetschek | Not checked yet |
-| 63 | TKMS | Not checked yet |
-| 64 | Aurubis | Not checked yet |
-| 65 | Springer Nature | Not checked yet |
-| 66 | Fuchs | Not checked yet |
-| 67 | Schaeffler | Not checked yet |
-| 68 | IONOS | Not checked yet |
-| 69 | United Internet | Not checked yet |
-| 70 | OHB | Not checked yet |
-| 71 | LEG Immobilien | Not checked yet |
-| 72 | 1&1 | Not checked yet |
-| 73 | Bechtle | Not checked yet |
-| 74 | KION Group | Not checked yet |
-| 75 | Birkenstock | Not checked yet |
-| 76 | TUI | Not checked yet |
-| 77 | RENK Group | Not checked yet |
-| 78 | Wacker Chemie | Not checked yet |
-| 79 | Sixt | Not checked yet |
-| 80 | Fielmann | Not checked yet |
-| 81 | PUMA | Not checked yet |
-| 82 | Aixtron | Not checked yet |
-| 83 | Krones | Not checked yet |
-| 84 | AUTO1 | Not checked yet |
-| 85 | Freenet | Not checked yet |
-| 86 | Aumovio | Not checked yet |
-| 87 | SCHOTT Pharma | Not checked yet |
-| 88 | Mainova | Not checked yet |
-| 89 | Carl Zeiss Meditec | Not checked yet |
-| 90 | Salzgitter | Not checked yet |
-| 91 | flatexDEGIRO | Not checked yet |
+| 61 | Fraport | StepStone only, 2026-12-13: 7 listings, no English-friendly fit |
+| 62 | Nemetschek | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 63 | TKMS | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
+| 64 | Aurubis | StepStone only, 2026-12-13: 18 listings, no English-friendly fit |
+| 65 | Springer Nature | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 66 | Fuchs | StepStone only, 2026-12-13: 37 listings, no English-friendly fit |
+| 67 | Schaeffler | StepStone only, 2026-12-13: 11 listings, no English-friendly fit |
+| 68 | IONOS | StepStone only, 2026-12-13: 27 listings, no English-friendly fit |
+| 69 | United Internet | StepStone only, 2026-12-13: 11 listings, no English-friendly fit |
+| 70 | OHB | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 71 | LEG Immobilien | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 72 | 1&1 | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 73 | Bechtle | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
+| 74 | KION Group | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
+| 75 | Birkenstock | StepStone only, 2026-12-13: 19 listings, no English-friendly fit |
+| 76 | TUI | StepStone only, 2026-12-13: 22 listings, no English-friendly fit |
+| 77 | RENK Group | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
+| 78 | Wacker Chemie | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 79 | Sixt | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 80 | Fielmann | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 81 | PUMA | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 82 | Aixtron | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
+| 83 | Krones | StepStone only, 2026-12-13: 5 listings, no English-friendly fit |
+| 84 | AUTO1 | StepStone only, 2026-12-13: 75 listings, no English-friendly fit |
+| 85 | Freenet | StepStone only, 2026-12-13: 43 listings, no English-friendly fit |
+| 86 | Aumovio | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 87 | SCHOTT Pharma | StepStone only, 2026-12-13: 2 listings, no English-friendly fit |
+| 88 | Mainova | StepStone only, 2026-12-13: 34 listings, no English-friendly fit |
+| 89 | Carl Zeiss Meditec | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 90 | Salzgitter | StepStone only, 2026-12-13: 15 listings, no English-friendly fit |
+| 91 | flatexDEGIRO | StepStone 2026-12-13: no listings there; careers site not reachable yet |
 | 92 | HUGO BOSS | Current employer |
-| 93 | Ottobock | Not checked yet |
-| 94 | Ströer | Not checked yet |
-| 95 | TAG Immobilien | Not checked yet |
-| 96 | Ceconomy | Not checked yet |
-| 97 | Südzucker | Not checked yet |
-| 98 | K+S | Not checked yet |
-| 99 | LEW (Lechwerke) | Not checked yet |
-| 100 | Jungheinrich | Not checked yet |
+| 93 | Ottobock | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 94 | Ströer | StepStone only, 2026-12-13: 44 listings, no English-friendly fit |
+| 95 | TAG Immobilien | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
+| 96 | Ceconomy | StepStone only, 2026-12-13: 1 listings, no English-friendly fit |
+| 97 | Südzucker | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 98 | K+S | StepStone 2026-12-13: no listings there; careers site not reachable yet |
+| 99 | LEW (Lechwerke) | StepStone only, 2026-12-13: 3 listings, no English-friendly fit |
+| 100 | Jungheinrich | StepStone only, 2026-12-13: 36 listings, no English-friendly fit |
