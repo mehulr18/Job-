@@ -198,3 +198,22 @@ Still not searchable: PUMA (jobs load only in a browser), Lufthansa (jobs come f
 | Working Student, Corporate Tax | Delivery Hero | Berlin | 2026-11-05 | – | Low | German tax topics; not your area |
 | Intern Inhouse Lean Process Consulting | BioNTech | Mainz | 2026-12-11 | – | Skip | Asks for very good German |
 | Fraud & Payment Analyst / Product Owner / Procurement Manager | Sixt | Munich | Nov 2026 | – | Skip | Several to 5+ years and/or fluent German |
+
+## 2026-12-14 - Search: daily (new since 12 Dec)
+
+Sources: StepStone (last 24 hours, 20 search terms, 347 listings), arbeitnow (last 3 days), and the careers sites of DHL, Allianz, BASF, Hannover Re, Munich Re, BioNTech, TUI, Sixt, Delivery Hero and AUTO1 (posted since 12 Dec). Siemens not rechecked (its list has no dates). 160 postings matched your target roles and were opened: 16 in English, 142 in German.
+
+| Job Title | Company | Location | Salary | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Werkstudent Group Controlling / HQ Controlling | DEKRA SE | Stuttgart | N/A | https://www.stepstone.de/stellenangebote--Werkstudent-Group-Controlling-HQ-Controlling-m-w-d-Stuttgart-DEKRA-SE--14905621-inline.html | High | Student. German posting, asks for good German + English; SAP, TM1, Power Automate, AI/automation a plus; start by agreement |
+| Working Student Performance Management – Global Field | TK Elevator | Düsseldorf | N/A | https://www.stepstone.de/stellenangebote--Working-Student-Performance-Management-Global-Field-d-f-m-Duesseldorf-TK-Elevator-GmbH--14906420-inline.html | High | Student. English; performance dashboards and reports in Excel and Power BI; no German requirement |
+| Intern – Private Credit & Private Equity Portfolio Management | Munich Re | Munich | N/A | https://careers.munichre.com/en/job/munich/intern-private-credit-and-private-equity-portfolio-management-m-f-d/3342/47763412672 | Medium | Internship. English, German an advantage; Excel/PowerPoint; private markets interest |
+| Werkstudent Finance and Treasury | ams OSRAM | Munich | N/A | https://www.stepstone.de/stellenangebote--Werkstudent-in-d-m-w-im-Bereich-Finance-and-Treasury-Muenchen-ams-OSRAM--14906771-inline.html | Medium | Student, 14 h/week. Very good German and English |
+| Working student – AI & Resilience Analytics | Allianz | Munich | N/A | https://careers.allianz.com/global/en/job/AISAIPGB105796EXTERNALENGLOBAL | Medium | Student. English; Allianz Risk Consulting; Master's students, ideally data science/statistics |
+| Junior Accountant | WSS Würth Shared Services | Künzelsau | N/A | https://www.stepstone.de/stellenangebote--Junior-Accountant-w-m-d-Kuenzelsau-Gaisbach-WSS-Wuerth-Shared-Services-GmbH--14906020-inline.html | Medium | Full-time. HGB/IFRS month- and year-end closing, group reporting; first experience; SAP a plus; German posting |
+| Controller | BeneVit | Mössingen | N/A | https://www.stepstone.de/stellenangebote--Controller-m-w-d-Moessingen-BeneVit--14906180-inline.html | Medium | Near Reutlingen. German posting; asks for controlling experience and very good Excel |
+| SAP FI/CO Key User | TUI | Hamburg | N/A | – | Low | Several years of finance/controlling experience; German |
+| SAP FI/CO Consultant S/4HANA Transformation | conet | several | N/A | – | Low | 3–4 years SAP FI/CO; very good German |
+| Working Student in Data and Information Management | ZEISS | Jena | N/A | – | Low | Data management; good German + English |
+| Founder's Associate Intern | Comena | Munich | N/A | – | Low | Startup generalist role |
+| Controller / Risikocontroller / Analyst Controlling (several) | various | various | N/A | – | Skip | Negotiation-level German and/or 3–5 years |
