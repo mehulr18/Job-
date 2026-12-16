@@ -217,3 +217,25 @@ Sources: StepStone (last 24 hours, 20 search terms, 347 listings), arbeitnow (la
 | Working Student in Data and Information Management | ZEISS | Jena | N/A | – | Low | Data management; good German + English |
 | Founder's Associate Intern | Comena | Munich | N/A | – | Low | Startup generalist role |
 | Controller / Risikocontroller / Analyst Controlling (several) | various | various | N/A | – | Skip | Negotiation-level German and/or 3–5 years |
+
+## 2026-12-16 - Search: new since Monday 14 Dec
+
+Sources: StepStone (posted in the last ~2 days, 20 search terms, 1,012 listings), arbeitnow, and the careers sites of DHL, Allianz, BASF, Hannover Re, Munich Re, BioNTech, TUI, Sixt, Delivery Hero and AUTO1. Postings already in this log were skipped. 322 new postings matched your target roles and were opened: 53 in English, 267 in German.
+
+| Job Title | Company | Location | Salary | Link | Fit | Notes |
+|-----------|---------|----------|--------|------|-----|-------|
+| Junior Managers Program (Trainee) – Leadership Journey in Controlling | Bosch | Gerlingen | N/A | https://www.stepstone.de/stellenangebote--Junior-Managers-Program-Trainee-Start-your-Leadership-Journey-in-Controlling-Gerlingen-Bosch-Gruppe--14913800-inline.html | High | 18–24 month rotation through controlling and finance; English posting; needs a completed Master's (yours: 09/2027), so time the application |
+| Working Student/Intern SAP BI Analyst | Allianz Technology | Unterföhring (Munich) | N/A | https://careers.allianz.com/global/en/job/AISAIPGB111847EXTERNALENGLOBAL | High | Student. English; Power BI, basic SAP BI; start now, internship 4–6 months or working student |
+| Internship – Investment Bank Central: Transformation, Global Process & Resilience Management (FIC) 2027 | Deutsche Bank | Frankfurt | N/A | https://www.stepstone.de/stellenangebote--Internship-f-m-x-in-Investment-Bank-Central-Transformation-Global-Process-Resilience-Management-Chief-Operating-Office-for-Global-Markets-FIC-2027-Frankfurt-am-Main-Deutsche-Bank-AG--14603562-inline.html | High | Internship 2–6 months, dates by agreement; English; transformation and process projects |
+| Controller Reporting Systems | Voith | Heidenheim | N/A | https://www.stepstone.de/stellenangebote--Controller-Reporting-Systems-mwd-Heidenheim-Voith-GmbH-Co-KGaA--14914015-inline.html | Medium | German posting but German only an advantage; TM1, SAP, Power BI; asks for relevant experience in an international group |
+| Intern – Allianz Consulting – Performance Steering | Allianz | Unterföhring (Munich) | N/A | https://careers.allianz.com/global/en/job/AISAIPGB111916EXTERNALENGLOBAL | Medium | Internship; English; inhouse consulting |
+| Intern – Investment Strategy Team | Allianz | Munich | N/A | https://careers.allianz.com/global/en/job/AISAIPGB111904EXTERNALENGLOBAL | Medium | Start March 2027, 6 months; economics students |
+| Praktikum im Chief Financial Office 2027 | Deutsche Bank | Frankfurt | N/A | https://www.stepstone.de/stellenangebote--Praktikum-d-m-w-im-Chief-Financial-Office-2027-Frankfurt-am-Main-Deutsche-Bank-AG--14603567-inline.html | Medium | 3–6 months; German posting, convincing German and English |
+| Internship in Group Strategic Analytics 2027 | Deutsche Bank | Frankfurt/Berlin/Bonn | N/A | https://www.stepstone.de/stellenangebote--Internship-f-m-x-in-Group-Strategic-Analytics-2027-Frankfurt-am-Main-Berlin-Bonn-Deutsche-Bank-AG--14603399-inline.html | Medium | 2–6 months; English; analytics/quant leaning |
+| Internship in Global Supply Chain Business Transformation | ZEISS Vision Care | Aalen | N/A | https://www.stepstone.de/stellenangebote--Internship-in-Global-Supply-Chain-Business-Transformation-f-m-x-Aalen-bei-Schwaebisch-Gmuend-ZEISS--14908783-inline.html | Medium | English; business transformation projects; Master's students |
+| (Junior) SAP Inhouse Consultant | EDEKA Zentrale | Hamburg | N/A | https://www.stepstone.de/stellenangebote--Junior-SAP-Inhouse-Consultant-m-w-d-Hamburg-EDEKA-ZENTRALE-Stiftung-Co-KG--14914213-inline.html | Medium | Full-time; German; first IT consulting experience; SAP customizing for billing processes |
+| Entry-level Programme Investment Bank: Corporate Finance (M&A/ECM) | Deutsche Bank | Frankfurt | N/A | – | Skip | Studies must be finished by 31 July 2027 (yours: September) |
+| Intern Implementation of R&S Project Management Tools | Rohde & Schwarz | Munich | N/A | – | Skip | Mandatory internship only |
+| Controller SAP & Reporting | Cteam | Ummendorf | N/A | – | Skip | 3+ years |
+| Accounts Payable & Treasury SME | Allianz | Frankfurt | N/A | – | Skip | Strong AP/treasury experience required |
+| Financial Accountant | ubitricity | Berlin | N/A | – | Low | Some to several years; HGB |
